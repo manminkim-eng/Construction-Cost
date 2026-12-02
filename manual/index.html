@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>개략공사비 사용자 매뉴얼 Ver-6.1 · MANMIN</title>
+<meta name="description" content="개략공사비 MANMIN Ver-6.1 사용자 매뉴얼 — 조달청 공공건축물 실적 · 건설공사비지수 환산 · 25/50/75 % 범위 · 공종 배분 · 서울시 2024 가이드 대조 · A4 개략공사비 검토서">
+<meta name="author" content="김만민 건축사 · ㈜대성건축사사무소">
+<meta name="theme-color" content="#785a28"><meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="./assets/fonts/manmin-fonts.css">
+<style>:root{--mh-a:#14110b;--mh-b:#785a28;--mh-c:#8f6b2e;--mh-accent:#f1cd7c;--mh-shadow:rgba(120,90,40,.35);--mh-btn-ink:#785a28;--mh-veil:0.25;--mh-bp:50%}
+
+:root{
+  --navy:#2D3A8C;--navy-d:#1F2A6B;--navy-l:#E9ECF8;--accent:#F4A261;--accent-d:#C97A3A;--accent-l:#FDF1E7;
+  --bg:#F8F9FA;--card:#FFFFFF;--text:#1A1A2E;--text2:#4A4F66;--line:#DDE1EA;--ok:#0F766E;--ng:#B42318;
+  --r:12px;--pad:24px;--shadow:0 4px 20px rgba(0,0,0,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-sans);font-size:16px;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--navy)}a:hover{color:var(--accent-d)}
+code,kbd,.mono{font-family:var(--font-mono);font-size:.9em}
+code{background:var(--navy-l);color:var(--navy-d);padding:1px 6px;border-radius:5px}
+kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 6px;background:#fff}
+/* 상단 */
+.top{position:relative;background:linear-gradient(135deg,var(--mh-a),var(--mh-b) var(--mh-bp),var(--mh-c));color:#fff;box-shadow:0 2px 20px var(--mh-shadow)}
+.top::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,var(--mh-veil));pointer-events:none}
+.top-in{position:relative;max-width:1240px;margin:0 auto;display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;padding:40px 24px 32px}
+.eyebrow{font-family:var(--font-brand);font-weight:700;font-size:12px;letter-spacing:.18em;color:var(--mh-accent)}
+.top h1{font-size:28px;font-weight:900;margin:8px 0 6px;line-height:1.35}
+.top .sub{opacity:.9;margin:0}
+.mh-main{flex:1 1 640px;min-width:0}
+.mh-eb{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.mh-ver{font:700 11px var(--font-brand);background:var(--mh-accent);color:#1A1A2E;border-radius:999px;padding:1px 10px}
+.mh-meta{margin:12px 0 0;font-size:13px;color:rgba(255,255,255,.9)}
+.mh-act{display:flex;gap:10px;flex-wrap:wrap}
+.mh-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:10px;font-size:15px;text-decoration:none}
+.mh-btn.pri{background:#fff;color:var(--mh-btn-ink);font-weight:700}
+.mh-btn.sec{border:1px solid rgba(255,255,255,.45);color:#fff}
+.mh-btn.pri:hover{background:var(--mh-accent);color:#1A1A2E}.mh-btn.sec:hover{background:rgba(255,255,255,.12);color:#fff}
+.mh-btn:focus-visible{outline:3px solid var(--mh-accent);outline-offset:2px}
+.mh-prog{position:fixed;top:0;left:0;right:0;height:3px;z-index:50;pointer-events:none}
+.mh-prog i{display:block;height:100%;width:0;background:var(--mh-accent)}
+.toc-sum{display:none}
+/* 레이아웃 */
+.wrap{max-width:1240px;margin:0 auto;padding:28px 24px 80px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px}
+nav.toc{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto;background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:18px 16px;font-size:14px}
+nav.toc h2{font-size:13px;letter-spacing:.12em;color:var(--text2);margin:0 0 8px}
+nav.toc ol{list-style:none;margin:0;padding:0}
+nav.toc li a{display:block;padding:5px 8px;border-radius:8px;text-decoration:none;color:var(--text)}
+nav.toc li a:hover,nav.toc li a.on{background:var(--navy-l);color:var(--navy)}
+nav.toc li.sub a{padding-left:20px;font-size:13px;color:var(--text2)}
+main{min-width:0}
+section.ch{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:var(--pad) calc(var(--pad) + 8px);margin-bottom:28px}
+section.ch>h2{font-size:24px;font-weight:700;color:var(--navy);margin:0 0 4px;display:flex;align-items:baseline;gap:10px}
+section.ch>h2 .n{font-family:var(--font-brand);font-weight:700;font-size:14px;color:#fff;background:var(--navy);border-radius:8px;padding:2px 9px}
+section.ch>.lead{color:var(--text2);margin:0 0 18px}
+h3{font-size:19px;color:var(--navy-d);margin:34px 0 10px;padding-top:6px;border-top:1px solid var(--line)}
+h3:first-of-type{border-top:0}
+h4{font-size:16px;margin:22px 0 8px}
+p{margin:8px 0}
+ul,ol{padding-left:22px}
+.note,.tip,.warn{border-radius:10px;padding:12px 16px;margin:14px 0;font-size:15px}
+.note{background:var(--navy-l);border-left:4px solid var(--navy)}
+.tip{background:var(--accent-l);border-left:4px solid var(--accent)}
+.warn{background:#FEF3F2;border-left:4px solid var(--ng)}
+.note b:first-child,.tip b:first-child,.warn b:first-child{margin-right:6px}
+/* 표 */
+.tbl{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:14px;background:#fff}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--navy-l);color:var(--navy-d);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-family:var(--font-mono);white-space:nowrap}
+.ok{color:var(--ok);font-weight:700}.ng{color:var(--ng);font-weight:700}
+/* 그림 */
+figure.shot{margin:18px 0 26px}
+figure.shot .frame{position:relative;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;cursor:zoom-in}
+figure.shot img{display:block;width:100%;height:auto}
+figure.narrow{max-width:420px}
+.pin{position:absolute;transform:translate(-50%,-50%);width:26px;height:26px;border-radius:50%;background:var(--accent);color:#1A1A2E;font:700 13px/26px var(--font-mono);text-align:center;box-shadow:0 0 0 3px #fff,0 2px 8px rgba(0,0,0,.35);pointer-events:none}
+figcaption{font-size:14px;color:var(--text2);margin-top:8px}
+.fno{font-family:var(--font-mono);font-size:11px;background:var(--navy);color:#fff;border-radius:6px;padding:1px 7px;margin-right:8px}
+ol.legend{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 16px;font-size:14px}
+ol.legend li{display:flex;gap:8px;align-items:flex-start}
+ol.legend b{flex:0 0 22px;height:22px;border-radius:50%;background:var(--accent);font:700 12px/22px var(--font-mono);text-align:center}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+/* 단계 */
+.steps{counter-reset:st;list-style:none;padding:0;margin:16px 0}
+.steps>li{counter-increment:st;position:relative;padding:4px 0 18px 54px;border-left:2px solid var(--line);margin-left:18px}
+.steps>li:last-child{border-left-color:transparent}
+.steps>li::before{content:counter(st);position:absolute;left:-19px;top:0;width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;font:700 15px/36px var(--font-mono);text-align:center;box-shadow:0 0 0 4px var(--bg)}
+.steps>li>b.t{display:block;font-size:17px;color:var(--navy-d);margin-bottom:2px}
+/* 수식 */
+.eq{font-family:var(--font-mono);background:#0F1630;color:#E8ECFF;border-radius:10px;padding:14px 18px;margin:12px 0;overflow-x:auto;font-size:14px;line-height:1.9;white-space:pre}
+.eq .c{color:#9AA6D6}
+.svgbox{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;margin:14px 0;overflow-x:auto}
+.svgbox svg{display:block;width:100%;min-width:640px;height:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin:14px 0}
+.card{border:1px solid var(--line);border-radius:var(--r);padding:16px;background:#fff}
+.card h5{margin:0 0 4px;font-size:15px;color:var(--navy)}
+.card p{margin:0;font-size:14px;color:var(--text2)}
+footer.foot{max-width:1240px;margin:0 auto;padding:0 24px 40px;color:var(--text2);font-size:13px}
+/* 라이트박스 */
+#lb{position:fixed;inset:0;background:rgba(10,14,30,.88);display:none;align-items:center;justify-content:center;z-index:99;cursor:zoom-out;padding:16px}
+#lb.open{display:flex}#lb img{max-width:100%;max-height:100%;border-radius:8px;background:#fff}
+.totop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;border:0;font-size:18px;box-shadow:var(--shadow);cursor:pointer}
+/* 반응형 5단계 */
+@media (max-width:1240px){.wrap{grid-template-columns:230px minmax(0,1fr);gap:24px}}
+@media (max-width:1024px){.wrap{grid-template-columns:1fr}nav.toc{position:static;max-height:none}nav.toc ol{columns:2}}
+@media (max-width:760px){.pair{grid-template-columns:1fr}section.ch{padding:20px 18px}.top h1{font-size:24px}}
+@media (max-width:640px){nav.toc ol{columns:1}body{font-size:15px}}
+@media (max-width:480px){.wrap,.top-in{padding-left:16px;padding-right:16px}.pin{width:22px;height:22px;font-size:11px;line-height:22px}}
+@media (max-width:400px){section.ch>h2{font-size:20px}}
+/* v-mh1 D4 접이식 목차 · D9 터치 44px (≤1024px) */
+@media (max-width:1024px){
+  nav.toc{padding:0 16px}
+  nav.toc .toc-sum{display:flex;align-items:center;justify-content:space-between;min-height:48px;font-weight:700;font-size:14px;color:var(--navy);cursor:pointer;list-style:none}
+  nav.toc .toc-sum::-webkit-details-marker{display:none}
+  nav.toc details:not([open]) ol,nav.toc details:not([open]) h2{display:none}
+  nav.toc details[open]{padding-bottom:12px}
+  nav.toc li a{display:flex;align-items:center;min-height:44px;padding:0 8px}
+}
+/* v-mh1 D5 좁은 화면 헤드 */
+@media (max-width:640px){
+  .top-in{padding:28px 16px 24px;gap:16px}.top h1{font-size:22px}.top .sub{font-size:13px}.mh-meta{font-size:12px}
+  .mh-act{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}.mh-btn{padding:0 8px;font-size:14px}
+}
+@media (max-width:480px){.eyebrow{letter-spacing:.04em}.mh-eb{gap:8px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* A4 인쇄 */
+@page{size:A4;margin:14mm 12mm 14mm}
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{background:#fff;font-size:10.5pt}
+  nav.toc,.totop,#lb{display:none!important}
+  .wrap{display:block;padding:0}
+  section.ch{box-shadow:none;padding:0 0 8mm;margin:0;break-before:page}
+  main{padding-bottom:8mm}
+  section.ch:first-of-type{break-before:auto}
+  figure.shot,.tbl,.eq,.svgbox,.note,.tip,.warn,.steps>li{break-inside:avoid}
+  h3,h4{break-after:avoid}
+  .top{border-radius:0;box-shadow:none}
+  .mh-prog,.mh-act{display:none!important}
+  .mh-meta{color:#fff}
+  .pfoot{position:fixed;bottom:0;left:0;right:0;height:6mm;background:#fff;font-size:8pt;color:#666;border-top:1px solid #ccc;padding-top:1.5mm;display:flex;justify-content:space-between}
+}
+.pfoot{display:none}
+@media print{.pfoot{display:flex}}
+/* ── 좁은 화면 대응(r1 · 2026-10-12) : 화면 전용 — 인쇄·PDF에는 영향 없음 ── */
+@media screen and (max-width:640px){
+  .k1 td:first-child,.k1 th:first-child{white-space:normal}
+  /* 글 표(숫자 칸 없는 표) → 행마다 카드로 쌓기 */
+  .tbl.stack{border:0;border-radius:0;overflow:visible}
+  .tbl.stack table,.tbl.stack tbody,.tbl.stack tr,.tbl.stack td{display:block;width:auto}
+  .tbl.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .tbl.stack table{background:transparent}
+  .tbl.stack tr{border:1px solid var(--line);border-radius:10px;background:#fff;margin:0 0 10px;overflow:hidden}
+  .tbl.stack td{border-bottom:1px solid var(--line);padding:8px 12px}
+  .tbl.stack tr td:last-child{border-bottom:0}
+  .tbl.stack td:first-child{background:var(--navy-l);color:var(--navy-d);font-weight:700}
+  .tbl.stack td[data-th]:not(:first-child)::before{content:attr(data-th);display:block;font-size:12px;font-weight:700;color:var(--text2);margin-bottom:2px}
+  .tbl.stack.c2 td[data-th]:not(:first-child)::before{display:none}
+  .tbl.stack td:empty{display:none}
+  /* 숫자 표 → 표 모양 유지, 글자·여백 축소, 넘치면 좌우로 밀기(오른쪽 그림자로 표시) */
+  .tbl:not(.stack){background:linear-gradient(to right,#fff 30%,rgba(255,255,255,0)) left/40px 100% no-repeat local,linear-gradient(to left,#fff 30%,rgba(255,255,255,0)) right/40px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,rgba(26,26,46,.22),transparent) right/12px 100% no-repeat scroll,#fff}
+  .tbl:not(.stack) table{font-size:13px;background:transparent}
+  .tbl:not(.stack) th,.tbl:not(.stack) td{padding:7px 8px}
+  /* 수식 → 줄바꿈 허용 */
+  .eq{white-space:pre-wrap;word-break:keep-all;font-size:13px;line-height:1.75;padding:12px 14px}
+  .eq .c{display:block;padding-left:1em}
+  .svgbox{position:relative}
+  .svgbox::after{content:"← 좌우로 밀어서 보기 →";display:block;text-align:center;font-size:12px;color:var(--text2);margin-top:6px;position:sticky;left:0}
+  ol.legend{grid-template-columns:1fr}
+  .steps>li{padding-left:34px;margin-left:14px}
+}
+.rev{white-space:nowrap}
+@media print{.rev{display:none}}
+/* v-mh1 D6 다크 모드(화면 전용 · 헤드 색 불변 · 그림과 흐름도는 흰 바탕 유지) */
+@media screen and (prefers-color-scheme:dark){
+  :root{--bg:#0F1420;--card:#171D2C;--text:#E6E8EF;--text2:#A9AFC3;--line:#2A3245;--navy-l:#232B45;--accent-l:#33281D;--shadow:0 4px 20px rgba(0,0,0,.35)}
+  a,section.ch>h2,h3,.steps>li>b.t,.card h5,nav.toc li a.on,nav.toc .toc-sum{color:#AEB8F5}
+  a:hover{color:#F4A261}
+  code{background:var(--navy-l);color:#C9D0FA}
+  kbd{background:var(--card);color:var(--text)}
+  table,.card,nav.toc,section.ch{background:var(--card)}
+  th{background:var(--navy-l);color:#C9D0FA}
+  .note{border-left-color:#7F8CE0}
+  .warn{background:#3A1F22}
+  .ok{color:#5EEAD4}.ng{color:#FDA29B}
+  figure.shot .frame,.svgbox{background:#fff;border-color:var(--line)}
+  .tbl.stack tr{background:var(--card)}
+  .tbl.stack td:first-child{color:#C9D0FA}
+  .tbl:not(.stack){background:var(--card)}
+}
+@media screen and (prefers-color-scheme:dark) and (max-width:640px){
+  .tbl:not(.stack){background:linear-gradient(to right,var(--card) 30%,rgba(23,29,44,0)) left/40px 100% no-repeat local,linear-gradient(to left,var(--card) 30%,rgba(23,29,44,0)) right/40px 100% no-repeat local,radial-gradient(farthest-side at 100% 50%,rgba(0,0,0,.5),transparent) right/12px 100% no-repeat scroll,var(--card)}
+}
+</style>
+</head><body>
+<div class="mh-prog" aria-hidden="true"><i></i></div>
+<header class="top"><div class="top-in">
+<div class="mh-main">
+<div class="mh-eb"><span class="eyebrow">MANMIN ENGINEERING · USER MANUAL</span><span class="mh-ver">Ver-6.1</span></div>
+<h1>개략공사비 사용자 매뉴얼</h1>
+<p class="sub">용도 · 연면적 → 물가 환산 ㎡당 범위 → 개략공사비 · 공종 배분 · 서울시 대조 · 유사 사례 → A4 개략공사비 검토서</p>
+<p class="mh-meta">2026-12-02 · 김만민 건축사 · ㈜대성건축사사무소 · 건축서비스산업 진흥법 제23조제2항 · 조달청 공공건축물공사비정보 · 건설공사비지수</p>
+</div>
+<div class="mh-act"><a class="mh-btn pri" href="../index.html" aria-label="개략공사비 열기">▶ 도구 열기</a><a class="mh-btn sec" href="개략공사비_사용자매뉴얼_Ver-6.1.pdf" download>⤓ PDF (A4)</a></div>
+</div></header>
+<div class="wrap"><nav class="toc" aria-label="목차"><details open><summary class="toc-sum">목차 <span aria-hidden="true">▾</span></summary><h2>목차</h2><ol><li><a href="#ch0">0. 이 매뉴얼에 대하여</a></li><li><a href="#ch1">1. 한눈에 보기</a></li><li class="sub"><a href="#s1-1">화면 구성</a></li><li class="sub"><a href="#s1-2">작업 탭</a></li><li class="sub"><a href="#s1-3">이용 잠금</a></li><li class="sub"><a href="#s1-4">설치·보관·매뉴얼</a></li><li><a href="#ch2">2. 따라하기</a></li><li><a href="#ch3">3. 탭별 기능 상세</a></li><li class="sub"><a href="#s3-1">① 사업 조건</a></li><li class="sub"><a href="#s3-2">② 기준 시점·물가</a></li><li class="sub"><a href="#s3-3">③ 표본 조건</a></li><li class="sub"><a href="#s3-4">사업 정보</a></li><li class="sub"><a href="#s3-5">④ 산정 결과</a></li><li class="sub"><a href="#s3-6">참고 약함·외삽</a></li><li class="sub"><a href="#s3-7">⑤ 공종 배분</a></li><li class="sub"><a href="#s3-8">⑥ 서울시 대조</a></li><li class="sub"><a href="#s3-9">⑦ 유사 사례</a></li><li class="sub"><a href="#s3-10">⑧ 별도 계상</a></li><li class="sub"><a href="#s3-11">개략공사비 검토서</a></li><li class="sub"><a href="#s3-12">기준표·자료 탭</a></li><li class="sub"><a href="#s3-13">안내 창</a></li><li class="sub"><a href="#s3-14">휴대전화 화면</a></li><li><a href="#ch4">4. 자료·계산 해설</a></li><li class="sub"><a href="#s4-1">근거와 쓰임</a></li><li class="sub"><a href="#s4-2">조달청 실적</a></li><li class="sub"><a href="#s4-3">건설공사비지수</a></li><li class="sub"><a href="#s4-4">표본·백분위</a></li><li class="sub"><a href="#s4-5">서울시 가이드</a></li><li class="sub"><a href="#s4-6">다루지 않는 것</a></li><li><a href="#ch5">5. 실무 작업 방법</a></li><li class="sub"><a href="#s5-1">단계별 절차</a></li><li class="sub"><a href="#s5-2">사업계획서에 쓸 때</a></li><li><a href="#ch6">6. 문제 해결·FAQ</a></li><li><a href="#ch7">부록</a></li><li class="sub"><a href="#a1">예제 입력·결과</a></li><li class="sub"><a href="#a2">버전 변경 내역</a></li><li class="sub"><a href="#a3">용어</a></li></ol></details></nav><main><style>
+#fig-s00_lock{max-width:420px}
+#fig-s03_cond,#fig-s04_base,#fig-s05_sample,#fig-s06_project,#fig-s07_result,#fig-s08_disc,#fig-s09_seoul,#fig-s10_case,#fig-s11_sep,#fig-s12_weak,#fig-s12b_weaksample,#fig-s13_order{max-width:560px}
+#fig-s15_a4page{max-width:600px}
+#fig-s18_modal,#fig-s19_modal_calc{max-width:640px}
+.k1 td:first-child,.k1 th:first-child{white-space:nowrap}
+@media (max-width:1240px){.eq{white-space:pre-wrap;word-break:keep-all}}
+.pair>div{min-width:0}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
+@media (max-width:760px){.tri{grid-template-columns:1fr}}
+@media print{
+  figure.shot{max-width:none!important}
+  figure.shot .frame{width:fit-content;max-width:100%}
+  figure.shot img{width:auto;height:auto;max-width:100%;max-height:118mm}
+  #fig-s15_a4page img,#fig-s16_reference img,#fig-s17_seoultbl img{max-height:200mm}
+  .pair{grid-template-columns:1fr 1fr}.tri{grid-template-columns:repeat(3,1fr)}
+  .brk .tbl{break-inside:auto}.brk tr{break-inside:avoid}.brk thead{display:table-header-group}
+}
+</style><section class="ch" id="ch0"><h2><span class="n">00</span>이 매뉴얼에 대하여</h2>
+<p class="lead">개략공사비는 <b>용도 · 연면적</b>만 넣으면 조달청 공공건축물 실적 <b>1,226건</b>을 <b>건설공사비지수로 기준 시점 금액</b>으로 바꾼 뒤, 같은 유형 · 비슷한 규모 사례의 <b>25 / 50 / 75 % 범위</b>로 ㎡당 공사비와 개략공사비를 내고, 공종 배분 · 서울시 2024 가이드 대조 · 유사 사례와 함께 <b>A4 개략공사비 검토서</b>로 정리하는 도구입니다. 공공건축 사업계획서의 <b>사업예산 초안</b>을 잡는 단계(「건축서비스산업 진흥법」 제23조제2항(공공건축 사업계획 사전검토))의 참고치입니다.</p>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">내용</th></tr></thead><tbody><tr><td class="">대상 프로그램</td><td class="">개략공사비 <b>MANMIN Ver-6.1</b>(v6.1.1) — 탭 막대 「📘 매뉴얼」 단추로 이 문서가 열립니다</td></tr><tr><td class="">접속 주소</td><td class=""><a href="https://manminkim-eng.github.io/Construction-Cost/" target="_blank" rel="noopener">manminkim-eng.github.io/Construction-Cost</a> — <b>허가받은 이용자 전용</b>(첫 화면 비밀번호, <a href="#s1-3">1-3</a>)</td></tr><tr><td class="">매뉴얼 판</td><td class=""><b>Ver-6.1</b> · 2026-12-02 · 작성 김만민 건축사(㈜대성건축사사무소)</td></tr><tr><td class="">내려받기</td><td class=""><a href="개략공사비_사용자매뉴얼_Ver-6.1.pdf" download>PDF(A4)</a> · <a href="../index.html">개략공사비 열기</a></td></tr><tr><td class="">예제</td><td class="">그림은 「일반청사 · 연면적 3,000 ㎡ · 철근콘크리트조 · 지상 4층 / 지하 1층 · 전북 · 신축 · 기준 시점 2026.09」로 캡처했습니다 — <b>표본 105건 · ㎡당 3,291 / 3,653 / 4,068 천원 · 개략공사비 9,873 / 10,959 / 12,204 백만원</b>(하한 / 중앙 / 상한)</td></tr><tr><td class="">읽는 순서</td><td class="">처음이면 1장 → 2장(따라하기). 사업계획서 · 예산 자료에 옮기기 전에는 4장(자료 · 계산) · 5장(실무)</td></tr></tbody></table></div></div>
+<div class="note"><b>표기</b>그림 위 주황색 번호(①②…)는 그림 아래 범례 번호와 같습니다. 그림을 누르면 크게 볼 수 있습니다. 금액은 부가가치세 · 관급자재 · 제경비를 포함한 <b>조달청 총공사비</b> 기준이며, ㎡당은 천원/㎡, 개략공사비는 백만원 또는 억 원으로 적습니다. 「25 %」 · 「50 %」 · 「75 %」는 표본을 작은 값부터 늘어놓았을 때의 백분위(하한 · 중앙 · 상한)입니다.</div>
+<div class="warn"><b>책임 한계 — 예산 편성 참고용 개략치</b>설계 내역 · 원가계산을 대신하지 않습니다. 설계비 · 감리비 · 철거 · 부담금 · 시설부대비 등은 <b>별도 계상</b>입니다(<a href="#s3-10">3-10</a>). 지역 차이 보정 계수는 넣지 않았고, 리모델링 · 개보수 · 공동주택은 다루지 않습니다(<a href="#s4-6">4-6</a>). 실제 예산은 설계 단계 내역서로 확정하십시오.</div>
+</section>
+<section class="ch" id="ch1"><h2><span class="n">01</span>한눈에 보기</h2>
+<p class="lead">설치 없이 브라우저에서 바로 실행되는 단일 페이지 앱(PWA)입니다. 실적 · 지수 · 서울시 단가는 <b>도구 안에 내장</b>되어 있어 조회에 인터넷이 필요 없고, 입력값은 <b>이 기기 브라우저에만</b> 저장됩니다.</p>
+<div class="cards">
+<div class="card"><h5>물가 환산</h5><p>사례마다 발주년월의 건설공사비지수를 붙여 <b>기준 시점 금액</b>으로 — 11년 실적을 함께 씀</p></div>
+<div class="card"><h5>표본 · 범위</h5><p>같은 유형 · 연면적 1/2 ~ 2배 사례를 자동 선택, <b>25 / 50 / 75 %</b> · 10건 미만이면 참고 약함</p></div>
+<div class="card"><h5>대조 · 배분</h5><p>공종 7종 배분 · <b>서울시 2024 가이드</b> 단가 대조 · 연면적이 가까운 유사 사례 10건</p></div>
+<div class="card"><h5>검토서</h5><p>A4 개략공사비 검토서 인쇄 · PDF · JPG, 표본 사례 CSV — 별도 계상 항목 ☑ 표시</p></div>
+</div>
+<h3 id="s1-1">1-1. 화면 구성</h3>
+<figure class="shot" id="fig-s01_overview"><div class="frame"><img src="images/s01_overview.webp" width="1440" height="900" loading="lazy" alt="전체 화면 — 조건 입력 · 산정 탭(예제)"><span class="pin" style="left:5.26%;top:13.49%">1</span><span class="pin" style="left:5.26%;top:19.93%">2</span><span class="pin" style="left:13.32%;top:25.27%">3</span><span class="pin" style="left:13.32%;top:33.86%">4</span><span class="pin" style="left:13.32%;top:47.51%">5</span><span class="pin" style="left:13.32%;top:88.00%">6</span></div><figcaption><span class="fno">S01</span>전체 화면 — 조건 입력 · 산정 탭(예제)</figcaption><ol class="legend"><li><b>1</b><span>작업 탭 · 📘 매뉴얼</span></li><li><b>2</b><span>요약 띠 — 용도 · 연면적 · ㎡당 · 개략공사비 · 표본</span></li><li><b>3</b><span>예산 편성 참고용 안내</span></li><li><b>4</b><span>개략공사비(중앙값) · 범위</span></li><li><b>5</b><span>① 사업 조건</span></li><li><b>6</b><span>② 기준 시점 · 물가</span></li></ol></figure>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">영역</th><th class="">내용</th></tr></thead><tbody><tr><td class="">머리</td><td class="">도구 이름 · 내장 자료(조달청 실적 건수 · 발주 기간 · 지수 최신 월 · 내장일)</td></tr><tr><td class="">요약 띠</td><td class="">용도 · 연면적 · ㎡당(중앙) · 개략공사비 · 표본 건수를 한 줄로</td></tr><tr><td class="">안내</td><td class="">「예산 편성 참고용 개략치」 — 설계 내역 · 원가계산을 대신하지 않음, 설계비 등은 별도 계상</td></tr><tr><td class="">개략공사비 띠</td><td class="">중앙값 금액과 범위(하한 ~ 상한) · ㎡당 중앙값</td></tr><tr><td class="">카드</td><td class="">왼쪽 ① 사업 조건 → ② 기준 시점 · 물가 → ③ 표본 조건 → 사업 정보, 오른쪽 ④ 산정 결과 → ⑤ 공종 배분 → ⑥ 서울시 대조 → ⑦ 유사 사례 → ⑧ 별도 계상</td></tr></tbody></table></div></div>
+<h3 id="s1-2">1-2. 작업 탭</h3>
+<figure class="shot" id="fig-s02_tabs"><div class="frame"><img src="images/s02_tabs.webp" width="1440" height="138" loading="lazy" alt="작업 탭"><span class="pin" style="left:6.82%;top:86.33%">1</span><span class="pin" style="left:16.11%;top:86.33%">2</span><span class="pin" style="left:26.26%;top:86.33%">3</span><span class="pin" style="left:86.34%;top:86.33%">4</span></div><figcaption><span class="fno">S02</span>작업 탭</figcaption><ol class="legend"><li><b>1</b><span>조건 입력 · 산정</span></li><li><b>2</b><span>개략공사비 검토서</span></li><li><b>3</b><span>기준표 · 자료</span></li><li><b>4</b><span>📘 매뉴얼</span></li></ol></figure>
+<p>「🧮 조건 입력 · 산정」에서 넣고 바로 결과를 보며, 「📄 개략공사비 검토서」에서 A4로 출력하고, 「📊 기준표 · 자료」에서 공사유형별 환산 단가 · 지수 · 서울시 단가 표를 봅니다. 「📘 매뉴얼」은 새 탭으로 이 문서를 엽니다(인터넷 연결이 없으면 열지 않고 안내).</p>
+<h3 id="s1-3">1-3. 이용 잠금</h3>
+<div class="pair"><div><figure class="shot" id="fig-s00_lock"><div class="frame"><img src="images/s00_lock.webp" width="388" height="369" loading="lazy" alt="첫 화면 — 비밀번호 창"><span class="pin" style="left:12.51%;top:44.22%">1</span><span class="pin" style="left:37.82%;top:59.24%">2</span><span class="pin" style="left:12.51%;top:66.15%">3</span></div><figcaption><span class="fno">S00</span>첫 화면 — 비밀번호 창</figcaption><ol class="legend"><li><b>1</b><span>비밀번호 입력</span></li><li><b>2</b><span>이 기기에서 기억(끄면 이번 창만)</span></li><li><b>3</b><span>열기</span></li></ol></figure></div><div><div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">내용</th></tr></thead><tbody><tr><td class="">비밀번호</td><td class="">도구 관리자에게 받습니다 — 이 매뉴얼에는 적지 않습니다</td></tr><tr><td class="">이 기기에서 기억</td><td class="">켜 두면(기본) 이 브라우저에서 다음부터 묻지 않습니다. 끄면 <b>이번 창을 닫을 때까지만</b> 열립니다(공용 PC)</td></tr><tr><td class="">다시 잠그기</td><td class="">브라우저의 사이트 데이터를 지우면 다시 비밀번호를 묻습니다</td></tr><tr><td class="">잠긴 동안</td><td class="">본문 · 단추 · 인쇄가 모두 숨습니다</td></tr><tr><td class="">매뉴얼</td><td class="">이 매뉴얼은 잠금 없이 누구나 볼 수 있습니다</td></tr></tbody></table></div></div></div></div>
+<div class="note"><b>잠금의 성격</b>허가받지 않은 일반 이용을 막는 <b>이용 잠금</b>입니다. 비밀번호 원문은 도구 코드에 들어 있지 않습니다(확인용 값만 비교). 비밀번호를 다른 사람에게 전하지 마십시오.</div>
+<h3 id="s1-4">1-4. 설치·보관·매뉴얼</h3>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">내용</th></tr></thead><tbody><tr><td class="">설치</td><td class="">휴대전화 · PC 브라우저의 「홈 화면에 추가」 · 「앱 설치」 — 자료가 내장되어 있어 <b>설치 뒤에는 오프라인에서도 산정</b>됩니다. 매뉴얼은 온라인 전용</td></tr><tr><td class="">보관</td><td class="">검토서를 PDF · JPG로 저장하고, 표본 사례는 CSV로 내려받아 엑셀에서 다시 볼 수 있습니다</td></tr><tr><td class="">입력값</td><td class="">이 기기 브라우저에만 저장(MANMIN_COST54_V1) — 다른 기기에서는 다시 넣습니다</td></tr><tr><td class="">건물개요</td><td class="">오른쪽 아래 「건물개요」 단추로 MANMIN 도구 공통 사업 정보(사업명 · 위치 등)를 함께 씁니다</td></tr></tbody></table></div></div>
+</section>
+<section class="ch" id="ch2"><h2><span class="n">02</span>따라하기</h2>
+<p class="lead">예제 「○○군 행정복지센터 신축 — 일반청사 3,000 ㎡」로 처음부터 검토서까지 갑니다. 값을 바꾸는 즉시 결과가 다시 계산됩니다(계산 단추 없음).</p>
+<ol class="steps">
+<li><b class="t">① 잠금 해제 · 용도</b>비밀번호를 넣어 엽니다(<a href="#s1-3">1-3</a>). 「① 사업 조건」의 <b>용도</b>에서 조달청 공사유형 「일반청사 (203)」을 고릅니다 — 괄호는 그 유형의 실적 건수입니다.</li>
+<li><b class="t">② 연면적 · 구조 · 공사 구분</b>연면적 <b>3000</b>, 구조 「철근콘크리트조」, 지상 4 · 지하 1, 시 · 도 「전북」, 공사 구분 「신축」. 구조 · 층수 · 시 · 도는 유사 사례와 표본 거르기에만 쓰이고 금액을 직접 바꾸지 않습니다.</li>
+<li><b class="t">③ 기준 시점 · 발주 예정</b>「② 기준 시점」은 기본(자료 최신 월 2026.09, 지수 138.31 잠정)으로 둡니다. 발주가 늦어지면 발주 예정 연월과 연 상승률을 넣습니다(<a href="#s3-2">3-2</a>).</li>
+<li><b class="t">④ 결과 보기</b>「④ 산정 결과」에 <b>㎡당 3,653 천원 · 개략공사비 109.6억 원</b>(범위 98.7억 원 ~ 122.0억 원)가 나옵니다. 「③ 표본 조건」에 「일반청사 실적 188건 (증축 사례 제외) 중 연면적 1/2 ~ 2배 → 표본 105건」로 표본이 어떻게 골라졌는지 적힙니다.</li>
+<li><b class="t">⑤ 공종 · 서울시 · 유사 사례</b>「⑤ 공종 배분」(건축 61.1 % 등), 「⑥ 서울시 대조」(공공업무사무소 1,500 ~ 5,000 ㎡ 환산 4,436 천원/㎡ — 조달청 중앙의 121.4 %), 「⑦ 유사 사례」(연면적이 가까운 10건)를 훑고, 「⑧ 별도 계상」에서 검토한 항목에 표시합니다.</li>
+<li><b class="t">⑥ A4 검토서</b>「사업 정보」에 사업명 · 발주기관 · 위치 · 작성자를 넣고 「📄 개략공사비 검토서」 탭에서 「🖨️ 인쇄 / PDF 저장」(인쇄 창에서 PDF로 저장) · 「🖼️ JPG 저장」 · 「🧾 표본 사례 CSV」.</li>
+</ol>
+<div class="pair"><div><figure class="shot" id="fig-s03_cond"><div class="frame"><img src="images/s03_cond.webp" width="550" height="392" loading="lazy" alt="① 사업 조건 — 예제 입력"><span class="pin" style="left:6.04%;top:27.83%">1</span><span class="pin" style="left:6.04%;top:44.14%">2</span><span class="pin" style="left:51.31%;top:44.14%">3</span><span class="pin" style="left:6.04%;top:60.72%">4</span><span class="pin" style="left:6.04%;top:77.29%">5</span><span class="pin" style="left:51.31%;top:77.29%">6</span><span class="pin" style="left:6.04%;top:89.02%">7</span></div><figcaption><span class="fno">S03</span>① 사업 조건 — 예제 입력</figcaption><ol class="legend"><li><b>1</b><span>용도 (조달청 공사유형 · 괄호 = 실적 건수)</span></li><li><b>2</b><span>연면적(㎡)</span></li><li><b>3</b><span>구조(유사 사례 · 선택)</span></li><li><b>4</b><span>지상 · 지하 층수(선택)</span></li><li><b>5</b><span>시 · 도(선택)</span></li><li><b>6</b><span>공사 구분 — 신축 · 증축(수평 · 수직)</span></li><li><b>7</b><span>증축 비율 근거 · 주의</span></li></ol></figure></div><div><figure class="shot" id="fig-s07_result"><div class="frame"><img src="images/s07_result.webp" width="550" height="483" loading="lazy" alt="④ 산정 결과 — 예제"><span class="pin" style="left:75.55%;top:8.14%">1</span><span class="pin" style="left:8.40%;top:24.38%">2</span><span class="pin" style="left:53.67%;top:24.38%">3</span><span class="pin" style="left:6.13%;top:44.89%">4</span><span class="pin" style="left:6.04%;top:63.82%">5</span><span class="pin" style="left:6.04%;top:82.73%">6</span></div><figcaption><span class="fno">S07</span>④ 산정 결과 — 예제</figcaption><ol class="legend"><li><b>1</b><span>기준 시점</span></li><li><b>2</b><span>적용 ㎡당 공사비(중앙)</span></li><li><b>3</b><span>개략공사비(중앙) · 범위</span></li><li><b>4</b><span>하한 25 % · 중앙 50 % · 상한 75 %</span></li><li><b>5</b><span>표본 분포</span></li><li><b>6</b><span>유의 · 경고</span></li></ol></figure></div></div>
+<div class="tip"><b>결과를 읽는 법</b>중앙값(50 %)을 예산 초안으로, 하한 ~ 상한(25 ~ 75 %)을 「같은 유형 · 비슷한 규모 공사의 가운데 절반이 있던 범위」로 읽습니다. 특수한 구조 · 마감 · 부지 조건이 있으면 상한 쪽을 검토하십시오.</div>
+</section>
+<section class="ch" id="ch3"><h2><span class="n">03</span>탭별 기능 상세</h2>
+<h3 id="s3-1">3-1. ① 사업 조건</h3>
+<figure class="shot" id="fig-s03_cond"><div class="frame"><img src="images/s03_cond.webp" width="550" height="392" loading="lazy" alt="① 사업 조건"><span class="pin" style="left:6.04%;top:27.83%">1</span><span class="pin" style="left:6.04%;top:44.14%">2</span><span class="pin" style="left:51.31%;top:44.14%">3</span><span class="pin" style="left:6.04%;top:60.72%">4</span><span class="pin" style="left:6.04%;top:77.29%">5</span><span class="pin" style="left:51.31%;top:77.29%">6</span><span class="pin" style="left:6.04%;top:89.02%">7</span></div><figcaption><span class="fno">S03</span>① 사업 조건</figcaption><ol class="legend"><li><b>1</b><span>용도 (조달청 공사유형 · 괄호 = 실적 건수)</span></li><li><b>2</b><span>연면적(㎡)</span></li><li><b>3</b><span>구조(유사 사례 · 선택)</span></li><li><b>4</b><span>지상 · 지하 층수(선택)</span></li><li><b>5</b><span>시 · 도(선택)</span></li><li><b>6</b><span>공사 구분 — 신축 · 증축(수평 · 수직)</span></li><li><b>7</b><span>증축 비율 근거 · 주의</span></li></ol></figure>
+<div class="brk"><div class="k1"><div class="tbl"><table><thead><tr><th class="">칸</th><th class="">내용</th></tr></thead><tbody><tr><td class="">용도</td><td class="">조달청 공사유형 27종 중 하나(괄호 = 실적 건수). 고르면 ⑥ 서울시 시설 구분이 자동 제안됩니다</td></tr><tr><td class="">연면적</td><td class="">㎡ — 표본(비슷한 규모)과 금액(㎡당 × 연면적)에 씁니다. 비우거나 0이면 결과를 내지 않습니다</td></tr><tr><td class="">구조</td><td class="">철근콘크리트조 · 철골철근콘크리트조 · 철골조 · 구분 없음 — 「같은 구조만」을 켤 때 표본을 거르고, 유사 사례 표에 표시</td></tr><tr><td class="">층수 · 시 · 도</td><td class="">검토서 표기 · 유사 사례 비교용. 시 · 도는 「같은 시 · 도만」을 켤 때 표본을 거름</td></tr><tr><td class="">공사 구분</td><td class="">신축 · 증축(수평) 95 ~ 100 % · 증축(수직) 85 ~ 90 % — 서울시 가이드 1-2의 신축공사비 대비 비율을 하한 · 중앙 · 상한에 곱합니다. 수직 증축은 기존 건물 안전진단 · 구조보강비가 들어 있지 않습니다</td></tr></tbody></table></div></div></div>
+<h3 id="s3-2">3-2. ② 기준 시점·물가</h3>
+<div class="pair"><div><figure class="shot" id="fig-s04_base"><div class="frame"><img src="images/s04_base.webp" width="550" height="264" loading="lazy" alt="② 기준 시점 · 물가 — 기본"><span class="pin" style="left:6.04%;top:40.92%">1</span><span class="pin" style="left:51.31%;top:40.92%">2</span><span class="pin" style="left:6.04%;top:66.28%">3</span><span class="pin" style="left:51.31%;top:66.28%">4</span></div><figcaption><span class="fno">S04</span>② 기준 시점 · 물가 — 기본</figcaption><ol class="legend"><li><b>1</b><span>기준 시점(건설공사비지수 연월)</span></li><li><b>2</b><span>기준 시점 지수</span></li><li><b>3</b><span>발주 예정 연월(선택)</span></li><li><b>4</b><span>연 상승률 %(선택)</span></li></ol></figure></div><div><figure class="shot" id="fig-s13_order"><div class="frame"><img src="images/s13_order.webp" width="550" height="264" loading="lazy" alt="발주 예정 2028-03 · 연 3 %"><span class="pin" style="left:6.04%;top:66.28%">1</span><span class="pin" style="left:51.31%;top:66.28%">2</span><span class="pin" style="left:6.04%;top:83.31%">3</span></div><figcaption><span class="fno">S13</span>발주 예정 2028-03 · 연 3 %</figcaption><ol class="legend"><li><b>1</b><span>발주 예정 2028-03</span></li><li><b>2</b><span>연 3 %</span></li><li><b>3</b><span>개월 수 · 상승 계수</span></li></ol></figure></div></div>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">칸</th><th class="">내용</th></tr></thead><tbody><tr><td class="">기준 시점</td><td class="">건설공사비지수의 연월 — 기본은 자료 최신 월(2026.09, 잠정치). 과거 시점 금액이 필요하면 바꿉니다</td></tr><tr><td class="">기준 시점 지수</td><td class="">고른 월의 지수(2020 = 100). 「잠정」은 한국건설기술연구원이 아직 확정하지 않은 최근 월</td></tr><tr><td class="">발주 예정 연월 · 연 상승률</td><td class="">둘 다 넣으면 상승 계수 = (1 + 상승률)^(개월 ÷ 12)을 곱합니다. 예: 2028-03 · 3 % → 18개월 · 계수 1.0453 → 중앙 114.6억 원. <b>기본 0 %</b> — 근거 없는 상승률은 넣지 않습니다</td></tr></tbody></table></div></div>
+<h3 id="s3-3">3-3. ③ 표본 조건</h3>
+<figure class="shot" id="fig-s05_sample"><div class="frame"><img src="images/s05_sample.webp" width="550" height="398" loading="lazy" alt="③ 표본 조건"><span class="pin" style="left:86.25%;top:9.73%">1</span><span class="pin" style="left:6.04%;top:27.45%">2</span><span class="pin" style="left:8.58%;top:44.47%">3</span><span class="pin" style="left:8.58%;top:58.39%">4</span><span class="pin" style="left:8.58%;top:72.31%">5</span><span class="pin" style="left:6.04%;top:82.29%">6</span></div><figcaption><span class="fno">S05</span>③ 표본 조건</figcaption><ol class="legend"><li><b>1</b><span>표본 건수 · 참고 약함 표시</span></li><li><b>2</b><span>규모 범위 — 자동 · 1/2~2배 · 1/3~3배 · 전체</span></li><li><b>3</b><span>같은 구조만</span></li><li><b>4</b><span>같은 시 · 도만</span></li><li><b>5</b><span>증축 · 증개축 사례 포함</span></li><li><b>6</b><span>표본을 고른 결과</span></li></ol></figure>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">칸</th><th class="">내용</th></tr></thead><tbody><tr><td class="">규모 범위</td><td class="">자동(기본) = 연면적 1/2 ~ 2배 → 10건 미만이면 1/3 ~ 3배 → 그래도 10건 미만이면 같은 유형 전체. 직접 1/2 ~ 2배 · 1/3 ~ 3배 · 유형 전체를 고를 수도 있습니다</td></tr><tr><td class="">같은 구조 · 같은 시 · 도만</td><td class="">위에서 구조 · 시 · 도를 고른 경우에만 거릅니다 — 표본이 줄면 참고 약함이 되기 쉽습니다</td></tr><tr><td class="">증축 사례 포함</td><td class="">기본은 공사명에 「증축 · 증개축 · 증·개축」이 든 사례(64건)를 뺍니다. 켜면 포함 — 공사 구분 증축과 함께 켜면 비율이 겹쳐 깎인다는 경고가 뜹니다</td></tr><tr><td class="">표본 결과</td><td class="">「실적 n건 중 … → 표본 n건」으로 어떻게 골랐는지 적고, 건수 배지(10건 미만 「참고 약함」)를 붙입니다. 3건 미만이면 범위를 내지 않습니다</td></tr></tbody></table></div></div>
+<h3 id="s3-4">3-4. 사업 정보</h3>
+<figure class="shot" id="fig-s06_project"><div class="frame"><img src="images/s06_project.webp" width="550" height="321" loading="lazy" alt="사업 정보"><span class="pin" style="left:6.04%;top:33.80%">1</span><span class="pin" style="left:6.04%;top:53.72%">2</span><span class="pin" style="left:51.31%;top:53.72%">3</span><span class="pin" style="left:6.04%;top:73.65%">4</span><span class="pin" style="left:67.49%;top:74.27%">5</span><span class="pin" style="left:83.08%;top:13.10%">6</span></div><figcaption><span class="fno">S06</span>사업 정보</figcaption><ol class="legend"><li><b>1</b><span>사업명</span></li><li><b>2</b><span>발주기관(건축주)</span></li><li><b>3</b><span>위치</span></li><li><b>4</b><span>작성자</span></li><li><b>5</b><span>작성일</span></li><li><b>6</b><span>자동 저장 시각</span></li></ol></figure>
+<p>사업명 · 발주기관 · 위치 · 작성자 · 작성일은 검토서 머리에 들어갑니다. 입력값은 자동 저장되며, 오른쪽 아래 「건물개요」와 공유되는 항목은 다른 MANMIN 도구에서도 읽을 수 있습니다.</p>
+<h3 id="s3-5">3-5. ④ 산정 결과</h3>
+<figure class="shot" id="fig-s07_result"><div class="frame"><img src="images/s07_result.webp" width="550" height="483" loading="lazy" alt="④ 산정 결과"><span class="pin" style="left:75.55%;top:8.14%">1</span><span class="pin" style="left:8.40%;top:24.38%">2</span><span class="pin" style="left:53.67%;top:24.38%">3</span><span class="pin" style="left:6.13%;top:44.89%">4</span><span class="pin" style="left:6.04%;top:63.82%">5</span><span class="pin" style="left:6.04%;top:82.73%">6</span></div><figcaption><span class="fno">S07</span>④ 산정 결과</figcaption><ol class="legend"><li><b>1</b><span>기준 시점</span></li><li><b>2</b><span>적용 ㎡당 공사비(중앙)</span></li><li><b>3</b><span>개략공사비(중앙) · 범위</span></li><li><b>4</b><span>하한 25 % · 중앙 50 % · 상한 75 %</span></li><li><b>5</b><span>표본 분포</span></li><li><b>6</b><span>유의 · 경고</span></li></ol></figure>
+<div class="brk"><div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">내용</th></tr></thead><tbody><tr><td class="">㎡당 공사비 (중앙)</td><td class="">표본 환산 ㎡당의 50 % 값 × 공사 구분 비율 — 작은 글씨는 표본 중앙(비율 적용 전)</td></tr><tr><td class="">개략공사비 (중앙)</td><td class="">적용 ㎡당 × 연면적 × 상승 계수 — 아래 작은 글씨가 하한 ~ 상한</td></tr><tr><td class="">범위 표</td><td class="">하한 25 % · 중앙 50 % · 상한 75 % — ㎡당(천원) · 개략공사비(백만원)</td></tr><tr><td class="">분포 그림</td><td class="">막대 = 25 ~ 75 %, 굵은 선 = 10 ~ 90 %, 점 = 표본 사례 하나하나(환산 ㎡당)</td></tr><tr><td class="">유의 · 경고</td><td class="">총공사비 정의 안내와 함께, 해당하면 참고 약함 · 외삽 · 증축 중복 · 서울시 경계값 경고</td></tr></tbody></table></div></div></div>
+<h3 id="s3-6">3-6. 참고 약함·외삽</h3>
+<div class="pair"><div><figure class="shot" id="fig-s12_weak"><div class="frame"><img src="images/s12_weak.webp" width="550" height="593" loading="lazy" alt="노유자시설 800 ㎡ — 결과와 경고"><span class="pin" style="left:8.40%;top:20.03%">1</span><span class="pin" style="left:6.04%;top:69.79%">2</span></div><figcaption><span class="fno">S12</span>노유자시설 800 ㎡ — 결과와 경고</figcaption><ol class="legend"><li><b>1</b><span>㎡당 · 금액은 그대로 산정</span></li><li><b>2</b><span>유형 전체 사용 · 외삽 경고(참고 약함)</span></li></ol></figure></div><div><figure class="shot" id="fig-s12b_weaksample"><div class="frame"><img src="images/s12b_weaksample.webp" width="550" height="440" loading="lazy" alt="같은 조건 — 표본 조건"><span class="pin" style="left:78.39%;top:8.87%">1</span><span class="pin" style="left:6.04%;top:76.72%">2</span></div><figcaption><span class="fno">S12</span>같은 조건 — 표본 조건</figcaption><ol class="legend"><li><b>1</b><span>55건 · 참고 약함</span></li><li><b>2</b><span>비슷한 규모 9건 → 유형 전체 55건</span></li></ol></figure></div></div>
+<p>노유자시설 800 ㎡는 1/3 ~ 3배 사례가 9건뿐이라 유형 전체 55건을 썼고(참고 약함), 800 ㎡가 그 유형 실적 연면적 범위(923 ~ 16,234 ㎡)보다 작아 <b>외삽</b> 경고가 붙었습니다. 결과(㎡당 중앙 3,399 천원 · 27.2억 원)는 나오지만 유사 사례 · 서울시 대조와 함께 보고, 필요하면 「규모 범위」를 바꿔 비교하십시오.</p>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">표시</th><th class="">조건</th></tr></thead><tbody><tr><td class="">참고 약함</td><td class="">표본 10건 미만 · 유형 전체로 넘어감 · 실적 연면적 범위 밖(외삽) 중 하나 — 배지와 검토서 유의사항에 표시</td></tr><tr><td class="">범위 없음</td><td class="">표본 3건 미만 — 금액을 내지 않습니다</td></tr><tr><td class="">외삽</td><td class="">연면적이 그 유형 전체 실적(증축 제외 여부와 무관)의 최소 ~ 최대 밖</td></tr></tbody></table></div></div>
+<h3 id="s3-7">3-7. ⑤ 공종 배분</h3>
+<figure class="shot" id="fig-s08_disc"><div class="frame"><img src="images/s08_disc.webp" width="550" height="370" loading="lazy" alt="⑤ 공종 배분"><span class="pin" style="left:6.13%;top:34.18%">1</span></div><figcaption><span class="fno">S08</span>⑤ 공종 배분</figcaption><ol class="legend"><li><b>1</b><span>공종 7종 비율 · 금액</span></li></ol></figure>
+<p>표본 사례마다 공종별 총계(직접공사비 + 제경비(부가가치세 포함) + 관급자재)의 비율을 낸 뒤 공종별 중앙값을 구하고 합이 100 %가 되게 맞춘 값입니다. 예제: 건축 61.1 % · 기계 9.3 % · 전기 12.8 % · 통신 5.5 % · 소방 3.3 % · 토목 6.1 % · 조경 1.8 %. 금액은 중앙 개략공사비에 비율을 곱한 값입니다.</p>
+<h3 id="s3-8">3-8. ⑥ 서울시 대조</h3>
+<figure class="shot" id="fig-s09_seoul"><div class="frame"><img src="images/s09_seoul.webp" width="550" height="369" loading="lazy" alt="⑥ 서울시 2024 가이드 대조"><span class="pin" style="left:6.04%;top:29.55%">1</span><span class="pin" style="left:6.04%;top:43.15%">2</span></div><figcaption><span class="fno">S09</span>⑥ 서울시 2024 가이드 대조</figcaption><ol class="legend"><li><b>1</b><span>서울시 시설 구분(자동 제안 · 바꿀 수 있음)</span></li><li><b>2</b><span>규모 구간 단가 · 기준 시점 환산 · 조달청 대비 %</span></li></ol></figure>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">내용</th></tr></thead><tbody><tr><td class="">시설 구분</td><td class="">용도에 맞춰 자동 제안(33종) — 맞지 않으면 바꾸거나 「대조 안 함」</td></tr><tr><td class="">가이드 단가</td><td class="">연면적이 든 규모 구간 · 공사 구분의 2024.3 기준 값(천원/㎡ · 부가가치세 포함)</td></tr><tr><td class="">기준 시점 환산</td><td class="">같은 건설공사비지수로 2024.03 → 기준 시점</td></tr><tr><td class="">조달청 대비</td><td class="">서울시 환산 ÷ 조달청 적용 ㎡당 중앙 — 예제 121.4 %</td></tr><tr><td class="">경계값</td><td class="">연면적이 구간 경계(예: 1,500 ㎡)이면 가이드 표기가 두 구간에 겹쳐 <b>작은 규모 구간</b>을 적용하고 그 사실을 안내</td></tr></tbody></table></div></div>
+<div class="note"><b>섞지 않음</b>서울시 단가는 서울시에서 시행된 공사의 설계가 평균입니다. 지역 · 표본이 달라 조달청 범위에 섞지 않고 나란히만 보여 줍니다 — 차이의 원인은 확인 필요입니다.</div>
+<h3 id="s3-9">3-9. ⑦ 유사 사례</h3>
+<figure class="shot" id="fig-s10_case"><div class="frame"><img src="images/s10_case.webp" width="550" height="589" loading="lazy" alt="⑦ 유사 사례"><span class="pin" style="left:6.04%;top:17.94%">1</span></div><figcaption><span class="fno">S10</span>⑦ 유사 사례</figcaption><ol class="legend"><li><b>1</b><span>연면적이 가까운 사례 10건 · 환산 ㎡당</span></li></ol></figure>
+<p>표본 중 연면적이 가까운 순 10건 — 공사명 · 발주년월 · 시 · 도 · 구조 · 층 · 연면적 · ㎡당 원값 · 환산값입니다. 예제 첫 줄은 「국민건강보험공단 평택지사 사옥 신축공사」입니다. 구조가 빈칸인 실적은 「미상」으로 표시합니다. 표본 전체는 검토서 탭의 「🧾 표본 사례 CSV」로 내려받습니다.</p>
+<h3 id="s3-10">3-10. ⑧ 별도 계상</h3>
+<figure class="shot" id="fig-s11_sep"><div class="frame"><img src="images/s11_sep.webp" width="550" height="695" loading="lazy" alt="⑧ 별도 계상 항목"><span class="pin" style="left:6.04%;top:19.58%">1</span></div><figcaption><span class="fno">S11</span>⑧ 별도 계상 항목</figcaption><ol class="legend"><li><b>1</b><span>설계비 · 감리비 · 부담금 등 — 고르면 A4에 표시</span></li></ol></figure>
+<p>서울시 가이드 1-3의 항목 — 타당성조사 · 기본계획, 철거 관련 · 정밀안전진단, 영향평가, 설계공모 · 설계 · 감리 · 설계VE · 측량, 부대공사, 이전 · 지장물 이설, 부담금 · 미술작품, 시설부대비, 그리고 조건부로 <b>지열시스템 도입 가산</b>(서울시 대상: 신축 · 연면적 3,300 ㎡ 이상 등 — 공사비 5.7 % 가산, 서울시 기준)까지 9항목. 위 개략공사비에 <b>들어 있지 않으므로</b> 사업예산에는 따로 더합니다. 검토한 항목에 표시하면 검토서 ▣ 6에 ☑로 남습니다.</p>
+<h3 id="s3-11">3-11. 개략공사비 검토서</h3>
+<figure class="shot" id="fig-s14_a4"><div class="frame"><img src="images/s14_a4.webp" width="1440" height="900" loading="lazy" alt="개략공사비 검토서 탭 — 출력 단추"><span class="pin" style="left:17.85%;top:26.49%">1</span><span class="pin" style="left:27.30%;top:26.49%">2</span><span class="pin" style="left:34.65%;top:26.49%">3</span><span class="pin" style="left:22.83%;top:37.69%">4</span></div><figcaption><span class="fno">S14</span>개략공사비 검토서 탭 — 출력 단추</figcaption><ol class="legend"><li><b>1</b><span>인쇄 / PDF</span></li><li><b>2</b><span>JPG 저장</span></li><li><b>3</b><span>표본 CSV</span></li><li><b>4</b><span>A4 개략공사비 검토서</span></li></ol></figure>
+<div class="pair"><div><figure class="shot" id="fig-s15_a4page"><div class="frame"><img src="images/s15_a4page.webp" width="818" height="1919" loading="lazy" alt="A4 검토서(예제)"><span class="pin" style="left:20.57%;top:12.73%">1</span><span class="pin" style="left:8.35%;top:31.58%">2</span><span class="pin" style="left:8.35%;top:39.55%">3</span><span class="pin" style="left:8.35%;top:46.46%">4</span><span class="pin" style="left:8.35%;top:52.42%">5</span><span class="pin" style="left:8.35%;top:69.30%">6</span><span class="pin" style="left:8.35%;top:79.33%">7</span><span class="pin" style="left:8.35%;top:85.66%">8</span></div><figcaption><span class="fno">S15</span>A4 검토서(예제)</figcaption><ol class="legend"><li><b>1</b><span>▣1 산정 조건</span></li><li><b>2</b><span>▣2 개략공사비</span></li><li><b>3</b><span>▣3 공종별 배분</span></li><li><b>4</b><span>▣4 서울시 대조</span></li><li><b>5</b><span>▣5 유사 사례</span></li><li><b>6</b><span>▣6 별도 계상</span></li><li><b>7</b><span>유의사항</span></li><li><b>8</b><span>적용 기준 및 자료</span></li></ol></figure></div><div><div class="k1"><div class="tbl"><table><thead><tr><th class="">구역</th><th class="">내용</th></tr></thead><tbody><tr><td class="">머리</td><td class="">사업명 · 발주기관 · 작성일 · 위치 · 용도 · 연면적 · 구조 · 층수 · 공사 구분</td></tr><tr><td class="">▣ 1 산정 조건</td><td class="">표본 선정 · 기준 시점 지수 · 물가 환산식 · 발주 예정 · 범위 정의</td></tr><tr><td class="">▣ 2 개략공사비</td><td class="">하한 · 중앙 · 상한의 표본 ㎡당 · 적용 ㎡당 · 금액</td></tr><tr><td class="">▣ 3 ~ ▣ 5</td><td class="">공종 배분 · 서울시 대조(참고) · 유사 사례</td></tr><tr><td class="">▣ 6 별도 계상</td><td class="">⑧에서 표시한 항목 ☑</td></tr><tr><td class="">유의사항</td><td class="">참고 약함 · 외삽 · 증축 중복 · 경계값 등 해당 경고</td></tr><tr><td class="">적용 기준</td><td class="">근거 법령(MST · 시행일) · 자료 출처 · 지수 갱신일</td></tr><tr><td class="">출력</td><td class="">🖨️ 인쇄 / PDF(인쇄 창에서 PDF로 저장) · 🖼️ JPG · 🧾 표본 사례 CSV — 화면과 같은 내용</td></tr></tbody></table></div></div></div></div>
+<h3 id="s3-12">3-12. 기준표·자료 탭</h3>
+<figure class="shot" id="fig-s16_reference"><div class="frame"><img src="images/s16_reference.webp" width="1092" height="1600" loading="lazy" alt="기준표 · 자료 탭"><span class="pin" style="left:94.05%;top:4.86%">1</span><span class="pin" style="left:2.96%;top:26.43%">2</span><span class="pin" style="left:2.96%;top:77.59%">3</span></div><figcaption><span class="fno">S16</span>기준표 · 자료 탭</figcaption><ol class="legend"><li><b>1</b><span>내장 실적 건수</span></li><li><b>2</b><span>공사유형별 환산 ㎡당 공사비</span></li><li><b>3</b><span>지수 연평균 · 연도별 중앙값</span></li></ol></figure>
+<figure class="shot" id="fig-s17_seoultbl"><div class="frame"><img src="images/s17_seoultbl.webp" width="1060" height="1200" loading="lazy" alt="서울시 2024 가이드 단가 33종(대조용)"></div><figcaption><span class="fno">S17</span>서울시 2024 가이드 단가 33종(대조용)</figcaption></figure>
+<p>근거 · 쓰임 설명과 내장 자료 요약(조달청 1,226건 · 발주 2015.01 ~ 2025.12 · 지수 2000.01 ~ 2026.09 (최신 월 잠정)), 공사유형별 환산 ㎡당 공사비(25 / 50 / 75 %, 증축 제외 · 전 규모), 지수 연평균 · 연도별 실적 중앙값, 서울시 가이드 단가 33종을 봅니다.</p>
+<h3 id="s3-13">3-13. 안내 창</h3>
+<div class="pair"><div><figure class="shot" id="fig-s18_modal"><div class="frame"><img src="images/s18_modal.webp" width="844" height="610" loading="lazy" alt="안내 창 — 이용방법"><span class="pin" style="left:4.19%;top:14.24%">1</span><span class="pin" style="left:15.09%;top:14.24%">2</span><span class="pin" style="left:26.31%;top:14.24%">3</span></div><figcaption><span class="fno">S18</span>안내 창 — 이용방법</figcaption><ol class="legend"><li><b>1</b><span>이용방법</span></li><li><b>2</b><span>산정 방식</span></li><li><b>3</b><span>자료 · 주의</span></li></ol></figure></div><div><figure class="shot" id="fig-s19_modal_calc"><div class="frame"><img src="images/s19_modal_calc.webp" width="844" height="526" loading="lazy" alt="안내 창 — 산정 방식"></div><figcaption><span class="fno">S19</span>안내 창 — 산정 방식</figcaption></figure></div></div>
+<p>오른쪽 아래 「공사비 안내」 단추를 누르면 이용방법 · 산정 방식 · 자료 · 주의를 세 쪽으로 봅니다.</p>
+<h3 id="s3-14">3-14. 휴대전화 화면</h3>
+<div class="tri"><div><figure class="shot narrow" id="fig-s20_mobile_input"><div class="frame"><img src="images/s20_mobile_input.webp" width="390" height="844" loading="lazy" alt="입력"></div><figcaption><span class="fno">S20</span>입력</figcaption></figure></div><div><figure class="shot narrow" id="fig-s21_mobile_result"><div class="frame"><img src="images/s21_mobile_result.webp" width="390" height="844" loading="lazy" alt="산정 결과"></div><figcaption><span class="fno">S21</span>산정 결과</figcaption></figure></div><div><figure class="shot narrow" id="fig-s22_mobile_a4"><div class="frame"><img src="images/s22_mobile_a4.webp" width="390" height="844" loading="lazy" alt="검토서"></div><figcaption><span class="fno">S22</span>검토서</figcaption></figure></div></div>
+<p>폭이 좁으면 카드가 한 줄로 내려오고, 검토서는 화면 폭에 맞춰 줄여 보여 줍니다(인쇄는 A4 그대로).</p>
+</section>
+<section class="ch" id="ch4"><h2><span class="n">04</span>자료·계산 해설</h2>
+<h3 id="s4-1">4-1. 근거와 쓰임</h3>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">근거</th><th class="">판 · 시행일</th><th class="">쓰임</th></tr></thead><tbody><tr><td class="">「건축서비스산업 진흥법」 제23조제2항</td><td class="">MST 276929 · 2026-01-02 시행(현행, lawmcp 2026-12-02 조회)</td><td class="">공공기관이 대통령령으로 정하는 공공건축 사업을 하려면 제22조의2제2항 각 호의 내용을 담은 사업계획서를 공공건축지원센터등에 제공해 검토를 요청해야 합니다 — 이 도구는 그 사업계획서의 <b>사업예산 초안</b> 참고치</td></tr></tbody></table></div></div>
+<p class="small">같은 조 제4항은 사업예산 · 입지 · 규모가 바뀌면 변경된 사업계획서의 자문 · 재검토를 정하고 있습니다 — 조건이 바뀌면 이 도구로 다시 산정해 비교할 수 있습니다.</p>
+<h3 id="s4-2">4-2. 조달청 실적</h3>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">내용</th></tr></thead><tbody><tr><td class="">자료</td><td class="">조달청 공공건축물공사비정보(공공데이터포털 15161866, 파일 2026-08-06)</td></tr><tr><td class="">범위</td><td class="">2015 ~ 2025년 발주 1,226건 · 공사유형 27종</td></tr><tr><td class="">총공사비</td><td class="">공종별 총계(직접공사비 + 제경비(부가가치세 포함) + 관급자재)의 합 — 설계비 · 감리비 · 부담금 등은 없음</td></tr><tr><td class="">증축 사례</td><td class="">공사명에 「증축 · 증개축 · 증·개축」이 든 64건 — 기본은 표본에서 뺌</td></tr><tr><td class="">구조</td><td class="">공사규모의 구조 — 빈칸 55건은 「미상」</td></tr></tbody></table></div></div>
+<h3 id="s4-3">4-3. 건설공사비지수</h3>
+<div class="eq">환산 ㎡당 공사비 = 사례 ㎡당 공사비 × (기준 시점 지수 ÷ 사례 발주년월 지수)</div>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">내용</th></tr></thead><tbody><tr><td class="">계열</td><td class="">건설공사비지수(2020 = 100) 「건물건설 및 건축보수 › 비주거용건물」 월별 — KOSIS DT_39701_A003 · 한국건설기술연구원</td></tr><tr><td class="">범위</td><td class="">2000.01 ~ 2026.09 (2026-11-04 갱신분, 최신 월은 잠정치)</td></tr><tr><td class="">서울시 가이드와 같은 계열</td><td class="">가이드가 쓴 값(2022.03 121.50 · 2023.03 127.09 · 2024.03 129.74)과 같습니다</td></tr><tr><td class="">효과</td><td class="">원값 중앙(천원/㎡)이 2015년 2,017 → 2025년 3,235로 오른 것이 환산 뒤 3,100 ~ 3,500 사이로 평탄해져 11년 표본을 함께 쓸 수 있습니다</td></tr></tbody></table></div></div>
+<h3 id="s4-4">4-4. 표본·백분위</h3>
+<div class="eq">하한 = 25 % 값 × 증축 하한 비율 · 중앙 = 50 % 값 × 중간 비율 · 상한 = 75 % 값 × 상한 비율
+개략공사비 = ㎡당 공사비 × 연면적 × 상승 계수 · 상승 계수 = (1 + 연 상승률)^(개월 ÷ 12)</div>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">내용</th></tr></thead><tbody><tr><td class="">표본</td><td class="">같은 공사유형 · 연면적 1/2 ~ 2배(자동 단계는 <a href="#s3-3">3-3</a>) · 기본 증축 제외</td></tr><tr><td class="">백분위</td><td class="">선형 보간 — 엑셀 PERCENTILE.INC와 같은 방식</td></tr><tr><td class="">최소 건수</td><td class="">10건 미만 참고 약함 · 3건 미만 범위 없음</td></tr><tr><td class="">공종 배분</td><td class="">사례별 공종 비율의 공종별 중앙값을 합 100 %로 맞춤</td></tr></tbody></table></div></div>
+<h3 id="s4-5">4-5. 서울시 가이드</h3>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">내용</th></tr></thead><tbody><tr><td class="">자료</td><td class="">서울특별시 「2024 공공건축물 건립 공사비 책정 가이드라인」 — 천원/㎡ · 부가가치세 포함 · 2024.3 기준</td></tr><tr><td class="">쓰는 곳</td><td class="">증축 비율(1-2) · 별도 계상 항목(1-3) · 시설별 단가 33종(대조용)</td></tr><tr><td class="">섞지 않는 이유</td><td class="">서울시 시행 공사의 설계가 평균이라 지역 · 표본이 다름 — 조달청 범위와 나란히만</td></tr></tbody></table></div></div>
+<h3 id="s4-6">4-6. 다루지 않는 것</h3>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">처리</th></tr></thead><tbody><tr><td class="">리모델링 · 개보수</td><td class="">조달청 실적 0건 — 다루지 않음</td></tr><tr><td class="">공동주택</td><td class="">기본형건축비 체계 — 다루지 않음</td></tr><tr><td class="">지역 보정</td><td class="">보정 계수는 근거 자료 확인 필요라 넣지 않음 — 「같은 시 · 도만」으로 비교</td></tr><tr><td class="">설계비 · 감리비 등</td><td class="">별도 계상(⑧)</td></tr><tr><td class="">특수 조건</td><td class="">부지 조성 · 연약지반 · 특수 구조 · 고급 마감 등은 표본 범위로만 반영</td></tr></tbody></table></div></div>
+</section>
+<section class="ch" id="ch5"><h2><span class="n">05</span>실무 작업 방법</h2>
+<h3 id="s5-1">5-1. 단계별 절차</h3>
+<div class="svgbox"><svg viewBox="0 0 900 210" role="img" aria-label="개략공사비 흐름: 조달청 실적을 건설공사비지수로 기준 시점 금액으로 바꾸고, 같은 유형 비슷한 규모 표본의 25 50 75 퍼센트 값에 연면적을 곱한 뒤 서울시 가이드와 대조해 A4 검토서로 남긴다">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#785a28"/></marker></defs>
+<style>.b{fill:#F6EFE2;stroke:#785a28;stroke-width:1.5}.o{fill:#FDF1E7;stroke:#C97A3A;stroke-width:1.5}.t{font:600 14px 'Noto Sans KR','Noto Sans KR Local',sans-serif;fill:#1A1A2E}.s{font:12px 'Noto Sans KR','Noto Sans KR Local',sans-serif;fill:#4A4F66}.l{stroke:#785a28;stroke-width:1.6;fill:none;marker-end:url(#ar)}</style>
+<rect class="b" x="10" y="20" width="200" height="72" rx="10"/><text class="t" x="22" y="48">① 조달청 실적</text><text class="s" x="22" y="72">1,226건 · 27종 · 2015~2025</text>
+<rect class="b" x="240" y="20" width="200" height="72" rx="10"/><text class="t" x="252" y="48">② 물가 환산</text><text class="s" x="252" y="72">건설공사비지수 · 기준 시점</text>
+<rect class="b" x="470" y="20" width="200" height="72" rx="10"/><text class="t" x="482" y="48">③ 표본 · 범위</text><text class="s" x="482" y="72">비슷한 규모 · 25/50/75 %</text>
+<rect class="o" x="700" y="20" width="190" height="72" rx="10"/><text class="t" x="712" y="48">④ 검토서</text><text class="s" x="712" y="72">A4 · JPG · 사례 CSV</text>
+<path class="l" d="M210,56 L238,56"/><path class="l" d="M440,56 L468,56"/><path class="l" d="M670,56 L698,56"/>
+<rect class="b" x="240" y="122" width="430" height="66" rx="10"/><text class="t" x="252" y="148">공종 배분 · 서울시 2024 가이드 대조 · 유사 사례</text><text class="s" x="252" y="171">대조는 나란히 보여 줄 뿐 조달청 범위에 섞지 않음</text>
+<path class="l" d="M455,120 L455,96"/>
+</svg></div>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">단계</th><th class="">내용</th></tr></thead><tbody><tr><td class="">① 조건</td><td class="">사업 개요의 용도 · 연면적 · 구조 · 증축 여부를 넣습니다</td></tr><tr><td class="">② 시점</td><td class="">예산 편성 연도와 발주 예정을 정해 기준 시점 · 상승률을 넣습니다(근거가 있을 때만)</td></tr><tr><td class="">③ 표본 확인</td><td class="">표본 건수 · 참고 약함 · 외삽 경고를 먼저 확인합니다</td></tr><tr><td class="">④ 대조</td><td class="">서울시 단가 · 유사 사례와 차이를 보고, 큰 차이는 원인을 적어 둡니다</td></tr><tr><td class="">⑤ 별도 계상</td><td class="">설계비 · 감리비 · 부담금 · 시설부대비 등을 따로 산정해 더합니다</td></tr><tr><td class="">⑥ 기록</td><td class="">A4 검토서(PDF)와 표본 CSV를 사업계획서 검토 자료로 남깁니다</td></tr></tbody></table></div></div>
+<h3 id="s5-2">5-2. 사업계획서에 쓸 때</h3>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">항목</th><th class="">방법</th></tr></thead><tbody><tr><td class="">금액 성격</td><td class="">「조달청 실적 기반 개략치(기준 시점 2026.09)」라고 적고, 설계 단계 내역서로 확정한다고 밝힙니다</td></tr><tr><td class="">범위 함께</td><td class="">중앙값 하나만 쓰지 말고 하한 ~ 상한을 함께 적습니다</td></tr><tr><td class="">지수 잠정</td><td class="">최신 월 지수는 잠정치 — 확정 뒤 다시 산정하면 조금 바뀔 수 있습니다</td></tr><tr><td class="">자료 갱신</td><td class="">실적 2026-08-06 · 지수 2026-11-04 갱신분 내장 — 새 자료가 나오면 도구 판이 올라갑니다</td></tr></tbody></table></div></div>
+</section>
+<section class="ch" id="ch6"><h2><span class="n">06</span>문제 해결·FAQ</h2>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">증상</th><th class="">해결</th></tr></thead><tbody><tr><td class="">비밀번호 창만 보여요</td><td class="">도구 관리자에게 받은 비밀번호를 넣습니다 — 공용 PC면 「이 기기에서 기억」을 끕니다(<a href="#s1-3">1-3</a>)</td></tr><tr><td class="">「이 환경에서는 잠금을 풀 수 없습니다」</td><td class="">https 주소가 아닌 곳(파일로 연 사본 등)이나 아주 오래된 브라우저입니다 — 위 접속 주소를 최신 Chrome · Edge · Safari로 엽니다</td></tr><tr><td class="">결과가 「—」예요</td><td class="">용도와 연면적을 모두 넣었는지, 표본이 3건 이상인지 확인합니다</td></tr><tr><td class="">「참고 약함」이 떠요</td><td class="">비슷한 규모 사례가 적거나 실적 범위 밖입니다(<a href="#s3-6">3-6</a>)</td></tr><tr><td class="">같은 구조만 켰더니 표본이 줄어요</td><td class="">거르기 조건을 늘리면 표본이 줄어듭니다 — 기본(끔)으로 비교</td></tr><tr><td class="">서울시 대조가 비어 있어요</td><td class="">시설 구분이 「대조 안 함」이거나 그 구분에 해당 규모 · 공사 구분 단가가 없습니다</td></tr><tr><td class="">증축인데 금액이 너무 낮아요</td><td class="">「증축 사례 포함」과 공사 구분 증축을 함께 켜면 비율이 겹쳐 깎입니다 — 경고 문구 확인</td></tr><tr><td class="">지역 차이는요</td><td class="">보정하지 않습니다 — 「같은 시 · 도만」으로 비교하거나 서울시 대조를 참고</td></tr><tr><td class="">다른 PC에서 입력값이 없어요</td><td class="">입력값은 기기마다 저장됩니다</td></tr><tr><td class="">매뉴얼 단추가 안 열려요</td><td class="">인터넷 연결을 확인합니다 — 매뉴얼은 온라인 전용</td></tr><tr><td class="">화면이 예전 판이에요</td><td class="">새로 고침(Ctrl+F5) 또는 앱을 닫았다 다시 엽니다</td></tr></tbody></table></div></div>
+</section>
+<section class="ch" id="ch7"><h2><span class="n">부록</span></h2>
+<h3 id="a1">A1. 예제 입력·결과</h3>
+<div class="brk"><div class="k1"><div class="tbl"><table><thead><tr><th class="">예제</th><th class="">조건</th><th class="">표본</th><th class="">㎡당 천원(25/50/75 %)</th><th class="">개략공사비 백만원(25/50/75 %)</th></tr></thead><tbody><tr><td class="">예제</td><td class="">일반청사 · 3,000 ㎡ · RC · 4/B1 · 전북 · 신축</td><td class="">105건(188건 중 1/2 ~ 2배)</td><td class="">3,291 / 3,653 / 4,068</td><td class="">9,873 / 10,959 / 12,204</td></tr><tr><td class="">발주 예정</td><td class="">위 + 2028-03 · 연 3 %</td><td class="">18개월 · 계수 1.0453</td><td class="">같음</td><td class="">10,320 / 11,455 / 12,757</td></tr><tr><td class="">참고 약함 · 외삽</td><td class="">노유자시설 · 800 ㎡</td><td class="">55건(유형 전체)</td><td class="">3,109 / 3,399 / 3,938</td><td class="">2,487 / 2,719 / 3,150</td></tr></tbody></table></div></div></div>
+<p class="small">서울시 대조(예제): 공공업무사무소 1,500 ~ 5,000 ㎡ · 신축 4,161 → 기준 시점 환산 4,436 천원/㎡ (조달청 중앙 대비 121.4 %).</p>
+<h3 id="a2">A2. 버전 변경 내역</h3>
+<div class="k1"><div class="tbl"><table><thead><tr><th class="">버전</th><th class="">내용</th></tr></thead><tbody><tr><td class="">Ver-6.1 · v6.1.1 (2026-12-02)</td><td class="">탭 막대 「📘 매뉴얼」 단추(오프라인이면 안내) · 서비스워커 캐시 이름 올림 · 사용자 매뉴얼(이 문서) — 계산 · 인쇄 불변</td></tr><tr><td class="">Ver-6.1 · v6.1.0 (2026-12-02)</td><td class="">신규 — 조달청 실적 1,226건 · 건설공사비지수 환산 · 표본 25 / 50 / 75 % · 공종 배분 · 서울시 2024 가이드 대조 · 유사 사례 · 별도 계상 · A4 검토서 · 이용 잠금. A-09 블라인드 교차검증 반영(외삽 경고 · 증축 판별 · 구조 미상 분리 · 서울시 경계값 · 증축 중복 경고)</td></tr></tbody></table></div></div>
+<h3 id="a3">A3. 용어</h3>
+<div class="brk"><div class="k1"><div class="tbl"><table><thead><tr><th class="">용어</th><th class="">뜻</th></tr></thead><tbody><tr><td class="">조달청 총공사비</td><td class="">공종별 총계(직접공사비 + 제경비(부가가치세 포함) + 관급자재)의 합</td></tr><tr><td class="">환산 ㎡당</td><td class="">사례 ㎡당을 건설공사비지수로 기준 시점에 맞춘 값</td></tr><tr><td class="">기준 시점</td><td class="">금액을 맞추는 지수 연월</td></tr><tr><td class="">백분위</td><td class="">표본을 늘어놓았을 때 그 비율 위치의 값 — 25 % 하한 · 50 % 중앙 · 75 % 상한</td></tr><tr><td class="">참고 약함</td><td class="">표본 10건 미만 · 유형 전체 사용 · 외삽 중 하나</td></tr><tr><td class="">외삽</td><td class="">실적 연면적 범위 밖의 연면적</td></tr><tr><td class="">상승 계수</td><td class="">(1 + 연 상승률)^(개월 ÷ 12) — 기준 시점에서 발주 예정까지</td></tr><tr><td class="">잠정치</td><td class="">아직 확정되지 않은 최근 월 지수</td></tr></tbody></table></div></div></div>
+</section></main></div>
+<footer class="foot">© 2026 김만민 건축사 · ㈜대성건축사사무소 · 개략공사비 사용자 매뉴얼 Ver-6.1 · 건축서비스산업 진흥법 제23조제2항 · 조달청 공공건축물공사비정보 · 건설공사비지수 · 서울시 2024 가이드라인 <span class="rev">· 첫 판 2026-12-02</span></footer>
+<div class="pfoot"><span>개략공사비 사용자 매뉴얼 Ver-6.1</span><span>2026-12-02</span></div>
+<div id="lb" role="dialog" aria-label="그림 확대"><img alt=""></div>
+<button class="totop" aria-label="맨 위로">↑</button>
+<script>
+(function(){
+  var lb=document.getElementById('lb'),li=lb.querySelector('img');
+  document.querySelectorAll('figure.shot .frame').forEach(function(f){f.addEventListener('click',function(){li.src=f.querySelector('img').src;li.alt=f.querySelector('img').alt;lb.classList.add('open');});});
+  lb.addEventListener('click',function(){lb.classList.remove('open');li.removeAttribute('src');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open');});
+  document.querySelector('.totop').addEventListener('click',function(){window.scrollTo(0,0);});
+  var links=[].slice.call(document.querySelectorAll('nav.toc a'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id);});}});},{rootMargin:'0px 0px -70% 0px'});
+    document.querySelectorAll('section.ch,h3[id]').forEach(function(s){io.observe(s);});
+  }
+})();
+/* 좁은 화면 표 쌓기 준비: 숫자 칸이 없는 표에 stack 표시, 각 칸에 머리글(data-th) 복사 */
+(function(){document.querySelectorAll('.tbl').forEach(function(t){var tb=t.querySelector('table');if(!tb||!tb.tHead)return;
+ if(tb.querySelector('td.num,th.num'))return;var hs=[].map.call(tb.tHead.rows[0].cells,function(c){return c.textContent.trim()});
+ [].forEach.call(tb.tBodies[0].rows,function(r){[].forEach.call(r.cells,function(c,i){if(hs[i])c.setAttribute('data-th',hs[i])})});t.classList.add('stack');if(hs.length===2)t.classList.add('c2')})})();
+/* v-mh1 D3 읽기 진행 막대 · D4 좁은 화면 목차 접힘 */
+(function(){var b=document.querySelector('.mh-prog i');if(b){var f=function(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.width=(m>0?h.scrollTop/m*100:0)+'%';};addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();}
+ var d=document.querySelector('nav.toc details'),mq=matchMedia('(max-width:1024px)');if(d){var s=function(){d.open=!mq.matches;};s();(mq.addEventListener?mq.addEventListener('change',s):mq.addListener(s));
+ d.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){if(mq.matches)d.open=false;});});}})();
+</script>
+</body></html>
